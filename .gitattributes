@@ -1,0 +1,14 @@
+* text=auto
+*.html text eol=lf
+*.css text eol=lf
+*.js text eol=lf
+*.vtt text eol=lf
+*.md text eol=lf
+*.txt -text
+*.pdf binary
+*.ttf binary
+*.webp binary
+*.zip binary
+*.gif binary
+*.png binary
+*.mp4 binary

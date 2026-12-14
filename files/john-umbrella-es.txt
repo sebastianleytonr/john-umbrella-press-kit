@@ -1,0 +1,59 @@
+JOHN UMBRELLA   /   KIT DE PRENSA
+
+https://sebastianleytonr.github.io/john-umbrella-press-kit/es.html
+
+Contacto de prensa   /   sebastianleytonr@gmail.com
+
+EN UNA FRASE
+
+Un plataformas de precisión donde una bandada de murciélagos se convierte en una escalera.
+
+DESCRIPCIÓN BREVE
+
+John Umbrella es un juego de plataformas de precisión en 2D ambientado en un castillo a la luz de la luna. Abrí el paraguas para frenar la caída, enganchate a una pared o apuntá hacia abajo para rebotar de un murciélago a otro. Cada sala esconde una moneda que solo conservás si llegás a la puerta.
+
+DESCRIPCIÓN COMPLETA
+
+Un murciélago se cruza justo donde John quiere aterrizar. Si apunta el paraguas hacia abajo, puede aprovechar el rebote para pasar por encima de un muro. Si lo abre sobre la cabeza, puede frenar la caída hasta que el siguiente murciélago quede a su alcance.
+
+John Umbrella es un juego de plataformas de precisión para una persona, desarrollado en Unity 6. En los 15 niveles de la demo actual, John atraviesa salones iluminados por antorchas, tejados bajo la lluvia y pasadizos llenos de pinchos. Puede deslizarse por una pared, saltar desde ella o engancharse con el mango del paraguas.
+
+Cada nivel tiene una moneda opcional. A veces está por debajo de la ruta más segura. Si bajás a buscarla, vas a tener que encontrar la forma de volver a subir. Si morís antes de cruzar la puerta, la moneda vuelve a su lugar.
+
+MECÁNICAS
+
+Planeá   /   Abrí el paraguas sobre la cabeza para frenar la caída y esperar a que se acerque el próximo murciélago.
+
+Rebotá   /   Mantené el salto en el aire para apuntar hacia abajo. Encadená rebotes y cruzá el foso sin tocar el suelo.
+
+Enganchate   /   Sujetate con el mango a una pared o al techo. Esperá a que se despeje el camino y soltate.
+
+FICHA TÉCNICA
+
+Género   /   Plataformas de precisión 2D
+Jugadores   /   Un jugador
+Estado   /   En desarrollo
+Demo   /   15 niveles en el castillo
+Versiones de desarrollo   /   Windows y macOS
+Controles   /   Teclado y mando
+Interfaz   /   Inglés y español
+Motor   /   Unity 6   /   2D URP
+Lanzamiento   /   Sin fecha anunciada
+
+DESARROLLO
+
+El editor de niveles se desarrolló dentro del juego en Unity. Permite mover un murciélago, ajustar el ritmo de una plataforma y probar el salto con el mismo personaje y la misma física de la partida.
+
+CAPTURAS
+
+john-umbrella-moonlight.png   /   John planea entre la luna llena y una pared de pinchos.
+john-umbrella-first-jump.png   /   John salta sobre un foso con una moneda al fondo.
+john-umbrella-switches.png   /   John planea entre interruptores de colores sobre una esfera verde.
+john-umbrella-gallery.png   /   John planea entre murciélagos y pinchos en el techo.
+john-umbrella-wall.png   /   John se sujeta a la pared junto a un pozo lleno de pinchos.
+john-umbrella-vault.png   /   John apunta el paraguas hacia los murciélagos bajo una plataforma móvil.
+john-umbrella-bats.png   /   Los murciélagos sobrevuelan un tejado bajo la lluvia, con una moneda en lo alto.
+john-umbrella-descent.png   /   John se desliza por un pasillo estrecho junto a una columna de pinchos.
+john-umbrella-moving-blocks.png   /   John maniobra con el paraguas entre bloques móviles con pinchos.
+
+Material para cobertura de John Umbrella. Acreditá a «John Umbrella» e indicá que las imágenes son de una versión en desarrollo. Para otros usos, contactá al proyecto.
