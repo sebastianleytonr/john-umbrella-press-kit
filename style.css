@@ -43,7 +43,6 @@ summary{font-size:15px;cursor:pointer;width:fit-content}
 .preview{display:flex;align-items:center;justify-content:center;width:100%;aspect-ratio:16/9;background:#f5f6f7}
 .preview img{object-fit:contain;height:100%}
 .preview:hover{outline:2px solid var(--link);outline-offset:1px}
-.logo{padding:9%}
 figcaption{color:var(--text);gap:5px}
 #contact p{font-size:15px;color:var(--muted);margin-top:10px}
 #contact .copy-row{margin-top:14px}
@@ -53,7 +52,6 @@ dialog::backdrop{background:#101217dd}
 .modal-foot .caption{flex:1}
 dialog button{min-width:40px;min-height:40px;font-size:26px}
 .full{object-fit:contain;aspect-ratio:16/9;max-height:72vh;background:#f5f6f7}
-.full.logo-view{padding:8%}
 body:has(dialog[open]){overflow:hidden}
 #feedback:not(:empty){position:fixed;left:50%;bottom:30px;transform:translateX(-50%);padding:7px 14px;background:#20242c;color:white}
 @media(max-width:960px){

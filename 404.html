@@ -6,7 +6,7 @@
 <title>Armbrella — Press kit</title>
 <script>
   // Forward previously shared press links to the corresponding renamed files.
-  const oldPath = location.pathname.match(/^\/john-umbrella-press-kit\/(media|art|screenshots|previews|files)\/john-umbrella-([a-z-]+\.(?:gif|mp4|png|webp|zip|txt|pdf))$/);
+  const oldPath = location.pathname.match(/^\/john-umbrella-press-kit\/(media|screenshots|previews|files)\/john-umbrella-([a-z-]+\.(?:gif|mp4|png|webp|zip|txt|pdf))$/);
   if (oldPath) location.replace('armbrella-' + oldPath[2]);
 </script>
 </head>

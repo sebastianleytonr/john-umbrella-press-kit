@@ -48,7 +48,6 @@
     const img = one('.full');
     img.src = item.href;
     img.alt = item.querySelector('img').alt;
-    img.classList.toggle('logo-view', item.classList.contains('logo'));
     one('.modal-foot a').href = item.href;
     one('.caption').textContent = item.dataset.name;
     one('.count').textContent = (index+1) + ' / ' + items.length;
