@@ -1,0 +1,59 @@
+Armbrella   /   Kit de prensa
+
+https://sebastianleytonr.github.io/john-umbrella-press-kit/es.html
+
+Contacto de prensa   /   sebastianleytonr@gmail.com
+
+EN UNA FRASE
+
+Armbrella es un juego de plataformas de precisión en 2D en el que recorrés un castillo con un paraguas.
+
+DESCRIPCIÓN BREVE
+
+Armbrella es un juego de plataformas de precisión en 2D ambientado en un castillo. Abrí el paraguas para frenar la caída, enganchate a la pared o apuntá hacia abajo para rebotar sobre los murciélagos. En cada nivel hay una moneda opcional que solo conservás si llegás a la salida.
+
+DESCRIPCIÓN COMPLETA
+
+En Armbrella recorrés un castillo con un paraguas. Hay fosos que no podés cruzar de un salto. Podés abrir el paraguas para frenar la caída, esperar a que un murciélago pase por debajo y rebotar sobre él para llegar al otro lado.
+
+La demo tiene 15 niveles. Podés deslizarte por las paredes, saltar desde ellas o enganchar el paraguas a una pared o al techo para esperar una plataforma móvil.
+
+Cada nivel tiene una moneda opcional. Si bajás a un foso a buscarla, todavía tenés que encontrar la forma de volver a subir. La moneda solo cuenta si terminás el nivel.
+
+MECÁNICAS
+
+Planeá   /   Abrí el paraguas sobre la cabeza para frenar la caída y esperar a que se acerque el próximo murciélago.
+
+Rebotá   /   Mantené el salto en el aire para apuntar hacia abajo. Encadená rebotes y cruzá el foso sin tocar el suelo.
+
+Enganchate   /   Sujetate con el mango a una pared o al techo. Esperá a que se despeje el camino y soltate.
+
+FICHA TÉCNICA
+
+Género   /   Plataformas de precisión 2D
+Jugadores   /   Un jugador
+Estado   /   En desarrollo
+Demo   /   15 niveles en el castillo
+Versiones de desarrollo   /   Windows y macOS
+Controles   /   Teclado y mando
+Interfaz   /   Inglés y español
+Motor   /   Unity 6   /   2D URP
+Lanzamiento   /   Sin fecha anunciada
+
+DESARROLLO
+
+Armbrella incluye un editor de niveles que permite mover un murciélago o ajustar el ritmo de una plataforma y probar el salto con la misma física del juego.
+
+CAPTURAS
+
+armbrella-moonlight.png   /   John planea entre la luna llena y una pared de pinchos.
+armbrella-first-jump.png   /   John salta sobre un foso con una moneda al fondo.
+armbrella-switches.png   /   John planea entre interruptores de colores sobre una esfera verde.
+armbrella-gallery.png   /   John planea entre murciélagos y pinchos en el techo.
+armbrella-wall.png   /   John se sujeta a la pared junto a un pozo lleno de pinchos.
+armbrella-vault.png   /   John apunta el paraguas hacia los murciélagos bajo una plataforma móvil.
+armbrella-bats.png   /   Los murciélagos sobrevuelan un tejado bajo la lluvia, con una moneda en lo alto.
+armbrella-descent.png   /   John se desliza por un pasillo estrecho junto a una columna de pinchos.
+armbrella-moving-blocks.png   /   John maniobra con el paraguas entre bloques móviles con pinchos.
+
+En notas de prensa, acreditá a Armbrella e indicá que el juego está en desarrollo. Para otros usos, escribinos.

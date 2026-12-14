@@ -1,19 +1,17 @@
-# John Umbrella
+# Armbrella
 
-A precision platformer where a swarm of bats becomes a staircase.
+Armbrella is a 2D precision platformer set in a castle. You use an umbrella to glide, hook onto walls and bounce off bats.
 
-[English press kit](https://sebastianleytonr.github.io/john-umbrella-press-kit/) · [Kit de prensa en español](https://sebastianleytonr.github.io/john-umbrella-press-kit/es.html) · [Download all media](https://sebastianleytonr.github.io/john-umbrella-press-kit/files/john-umbrella-press-kit.zip)
-
-![John Umbrella](art/john-umbrella-banner.png)
+[English press kit](https://sebastianleytonr.github.io/john-umbrella-press-kit/) · [Kit de prensa en español](https://sebastianleytonr.github.io/john-umbrella-press-kit/es.html) · [Download the ZIP](https://sebastianleytonr.github.io/john-umbrella-press-kit/files/armbrella-press-kit.zip)
 
 ## Press materials
 
-- [Gameplay montage](media/john-umbrella-gameplay.mp4) and two animated GIFs
+- [Gameplay video](media/armbrella-gameplay.mp4) and [GIFs](media)
 - [Nine 1920 × 1080 screenshots](screenshots)
 - [Transparent logo, key art and banner](art)
-- [English factsheet](files/john-umbrella-en.pdf) and [ficha en español](files/john-umbrella-es.pdf)
-- [English copy](files/john-umbrella-en.txt) and [textos en español](files/john-umbrella-es.txt)
+- [English factsheet](files/armbrella-en.pdf) and [ficha en español](files/armbrella-es.pdf)
+- [English copy](files/armbrella-en.txt) and [textos en español](files/armbrella-es.txt)
 
-For coverage of John Umbrella, please credit “John Umbrella” and label footage as in development. Send questions and requests for other uses to [sebastianleytonr@gmail.com](mailto:sebastianleytonr@gmail.com).
+For press coverage, please credit Armbrella and mention that the game is in development.
 
-The site uses the VT323 typeface under the [SIL Open Font License](fonts/VT323-OFL.txt).
+[sebastianleytonr@gmail.com](mailto:sebastianleytonr@gmail.com)

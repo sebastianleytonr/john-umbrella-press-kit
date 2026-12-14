@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Armbrella — Press kit</title>
+<script>
+  // Forward previously shared press links to the corresponding renamed files.
+  const oldPath = location.pathname.match(/^\/john-umbrella-press-kit\/(media|art|screenshots|previews|files)\/john-umbrella-([a-z-]+\.(?:gif|mp4|png|webp|zip|txt|pdf))$/);
+  if (oldPath) location.replace('armbrella-' + oldPath[2]);
+</script>
+</head>
+<body style="margin:3em;font:1rem system-ui">
+<h1>Armbrella</h1>
+<p><a href="/john-umbrella-press-kit/">Press kit</a> · <a href="/john-umbrella-press-kit/es.html">Kit de prensa</a></p>
+</body>
+</html>

@@ -1,0 +1,59 @@
+Armbrella   /   Press kit
+
+https://sebastianleytonr.github.io/john-umbrella-press-kit/
+
+Press contact   /   sebastianleytonr@gmail.com
+
+ONE LINE
+
+Armbrella is a 2D precision platformer about using an umbrella to get through a castle.
+
+SHORT DESCRIPTION
+
+Armbrella is a 2D precision platformer set in a castle. Open your umbrella to slow your fall, hook it onto a wall or point it down to bounce off bats. Each level has an optional coin. To keep it, you have to reach the exit.
+
+FULL DESCRIPTION
+
+In Armbrella, you use an umbrella to make your way through a castle. Some gaps are too wide to jump across. You can open the umbrella to slow your fall, wait for a bat to fly underneath you and bounce off it to reach the other side.
+
+The demo has 15 levels. You can slide down walls, jump away from them or hook the umbrella onto a wall or ceiling to wait for a moving platform.
+
+Each level has one optional coin. If you drop into a pit to pick it up, you still have to find a way back out. The coin only counts if you finish the level.
+
+GAMEPLAY
+
+Glide   /   Open the umbrella overhead to slow your fall and let a moving target come to you.
+
+Bounce   /   Hold jump in midair to point the umbrella down. Chain bounces across a gap without touching the ground.
+
+Hook   /   Catch a wall or ceiling with the handle. Wait for a clear path, then let go.
+
+FACTSHEET
+
+Genre   /   2D precision platformer
+Players   /   Single-player
+Status   /   In development
+Demo   /   15 castle levels
+Development builds   /   Windows and macOS
+Controls   /   Keyboard and gamepad
+Interface   /   English and Spanish
+Engine   /   Unity 6   /   2D URP
+Release date   /   Unannounced
+
+DEVELOPMENT
+
+Armbrella has a built-in level editor. It lets designers move a bat or adjust a platform’s timing and try the jump with the same physics as the game.
+
+SCREENSHOTS
+
+armbrella-moonlight.png   /   John glides between the full moon and a wall of spikes.
+armbrella-first-jump.png   /   John jumps across a pit with a coin at the bottom.
+armbrella-switches.png   /   John glides between colored switches above a green orb.
+armbrella-gallery.png   /   John floats past bats and a row of ceiling spikes.
+armbrella-wall.png   /   John clings to a wall at the entrance to a spike-lined shaft.
+armbrella-vault.png   /   John points the umbrella down toward the bats below a moving platform.
+armbrella-bats.png   /   Bats patrol a rainy rooftop below a suspended coin.
+armbrella-descent.png   /   John slides down a narrow passage beside a column of spikes.
+armbrella-moving-blocks.png   /   John steers the umbrella between moving spike blocks.
+
+For press coverage, please credit Armbrella and mention that the game is in development. Contact us for other uses.
