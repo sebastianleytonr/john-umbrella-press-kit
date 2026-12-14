@@ -44,6 +44,8 @@ DEVELOPMENT
 
 Armbrella has a built-in level editor. It lets designers move a bat or adjust a platform’s timing and try the jump with the same physics as the game.
 
+The final soundtrack isn’t ready yet. All music in the game and video comes from test MIDI tracks.
+
 SCREENSHOTS
 
 armbrella-moonlight.png   /   John glides between the full moon and a wall of spikes.

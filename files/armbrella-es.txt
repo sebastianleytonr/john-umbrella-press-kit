@@ -44,6 +44,8 @@ DESARROLLO
 
 Armbrella incluye un editor de niveles que permite mover un murciélago o ajustar el ritmo de una plataforma y probar el salto con la misma física del juego.
 
+La banda sonora definitiva todavía no está lista. Toda la música del juego y del video es MIDI de prueba.
+
 CAPTURAS
 
 armbrella-moonlight.png   /   John planea entre la luna llena y una pared de pinchos.

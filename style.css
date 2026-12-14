@@ -31,6 +31,7 @@ video{aspect-ratio:16/9}
 .clip-row,figcaption,.heading span{font-size:14px;color:var(--muted)}
 .clip-row,figcaption{margin-top:10px}
 .clip-row{justify-content:start;gap:7px 24px}
+#music-note{margin-top:10px;font-size:14px;color:var(--muted);line-height:1.5;text-wrap:balance}
 .facts{display:grid;grid-template-columns:1fr 1fr;column-gap:8%;margin:18px 0}
 dl div{display:grid;grid-template-columns:45% 55%;padding:5px 0}
 dt{color:var(--muted)}
